@@ -1,0 +1,3 @@
+# Replace this reserved example domain with a website you are allowed to process.
+# This file documents the input format; it is not the offline demo.
+https://company.example/
